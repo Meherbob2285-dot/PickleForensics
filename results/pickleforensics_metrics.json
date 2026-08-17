@@ -1,0 +1,88 @@
+{
+  "opcode_only": {
+    "metrics": {
+      "TP": 24,
+      "TN": 20,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "cv_mean": 1.0,
+      "cv_std": 0.0
+    },
+    "params": {
+      "max_depth": 2,
+      "min_samples_leaf": 1
+    },
+    "predicates": [
+      {
+        "confidence": 1.0,
+        "support": 1,
+        "n_benign": 0,
+        "conditions": [
+          "op_freq_GLOBAL > 0.05"
+        ],
+        "pure": "True"
+      }
+    ],
+    "rules": [
+      {
+        "rule_id": "PF-001",
+        "confidence": 1.0,
+        "support": 1,
+        "conditions": [
+          "op_freq_GLOBAL > 0.05"
+        ],
+        "rule_str": "op_freq_GLOBAL > 0.05",
+        "type": "opcode_static"
+      }
+    ],
+    "top_features": {
+      "op_freq_GLOBAL": 1.0
+    }
+  },
+  "combined": {
+    "metrics": {
+      "TP": 24,
+      "TN": 20,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "cv_mean": 1.0,
+      "cv_std": 0.0
+    },
+    "params": {
+      "max_depth": 2,
+      "min_samples_leaf": 1
+    },
+    "predicates": [
+      {
+        "confidence": 1.0,
+        "support": 1,
+        "n_benign": 0,
+        "conditions": [
+          "op_present_PERSID \u2264 0.5"
+        ],
+        "pure": "True"
+      }
+    ],
+    "rules": [
+      {
+        "rule_id": "PF-001",
+        "confidence": 1.0,
+        "support": 1,
+        "conditions": [
+          "op_present_PERSID \u2264 0.5"
+        ],
+        "rule_str": "op_present_PERSID \u2264 0.5",
+        "type": "opcode_static"
+      }
+    ],
+    "top_features": {
+      "op_present_PERSID": 1.0
+    }
+  }
+}

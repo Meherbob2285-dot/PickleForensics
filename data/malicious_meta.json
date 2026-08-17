@@ -1,0 +1,962 @@
+[
+  {
+    "path": "data/malicious/mal_A1_eval_000.pkl",
+    "attack_id": "A1_eval",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Classic eval() \u2014 listed in PickleScan's _unsafe_globals",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A1_eval_001.pkl",
+    "attack_id": "A1_eval",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Classic eval() \u2014 listed in PickleScan's _unsafe_globals",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A1_eval_002.pkl",
+    "attack_id": "A1_eval",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Classic eval() \u2014 listed in PickleScan's _unsafe_globals",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A1_eval_003.pkl",
+    "attack_id": "A1_eval",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Classic eval() \u2014 listed in PickleScan's _unsafe_globals",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A1_eval_004.pkl",
+    "attack_id": "A1_eval",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Classic eval() \u2014 listed in PickleScan's _unsafe_globals",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A1_eval_005.pkl",
+    "attack_id": "A1_eval",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Classic eval() \u2014 listed in PickleScan's _unsafe_globals",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A1_eval_006.pkl",
+    "attack_id": "A1_eval",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Classic eval() \u2014 listed in PickleScan's _unsafe_globals",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A1_eval_007.pkl",
+    "attack_id": "A1_eval",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Classic eval() \u2014 listed in PickleScan's _unsafe_globals",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A1_eval_008.pkl",
+    "attack_id": "A1_eval",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Classic eval() \u2014 listed in PickleScan's _unsafe_globals",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A1_eval_009.pkl",
+    "attack_id": "A1_eval",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Classic eval() \u2014 listed in PickleScan's _unsafe_globals",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A1_eval_010.pkl",
+    "attack_id": "A1_eval",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Classic eval() \u2014 listed in PickleScan's _unsafe_globals",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A1_eval_011.pkl",
+    "attack_id": "A1_eval",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Classic eval() \u2014 listed in PickleScan's _unsafe_globals",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A1_eval_012.pkl",
+    "attack_id": "A1_eval",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Classic eval() \u2014 listed in PickleScan's _unsafe_globals",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A1_eval_013.pkl",
+    "attack_id": "A1_eval",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Classic eval() \u2014 listed in PickleScan's _unsafe_globals",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A1_eval_014.pkl",
+    "attack_id": "A1_eval",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Classic eval() \u2014 listed in PickleScan's _unsafe_globals",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A1_eval_015.pkl",
+    "attack_id": "A1_eval",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Classic eval() \u2014 listed in PickleScan's _unsafe_globals",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A1_eval_016.pkl",
+    "attack_id": "A1_eval",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Classic eval() \u2014 listed in PickleScan's _unsafe_globals",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A1_eval_017.pkl",
+    "attack_id": "A1_eval",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Classic eval() \u2014 listed in PickleScan's _unsafe_globals",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A1_eval_018.pkl",
+    "attack_id": "A1_eval",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Classic eval() \u2014 listed in PickleScan's _unsafe_globals",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A1_eval_019.pkl",
+    "attack_id": "A1_eval",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Classic eval() \u2014 listed in PickleScan's _unsafe_globals",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A2_staged_000.pkl",
+    "attack_id": "A2_staged",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Staged payload via urllib \u2014 Sour Pickles \u00a73 technique",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A2_staged_001.pkl",
+    "attack_id": "A2_staged",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Staged payload via urllib \u2014 Sour Pickles \u00a73 technique",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A2_staged_002.pkl",
+    "attack_id": "A2_staged",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Staged payload via urllib \u2014 Sour Pickles \u00a73 technique",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A2_staged_003.pkl",
+    "attack_id": "A2_staged",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Staged payload via urllib \u2014 Sour Pickles \u00a73 technique",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A2_staged_004.pkl",
+    "attack_id": "A2_staged",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Staged payload via urllib \u2014 Sour Pickles \u00a73 technique",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A2_staged_005.pkl",
+    "attack_id": "A2_staged",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Staged payload via urllib \u2014 Sour Pickles \u00a73 technique",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A2_staged_006.pkl",
+    "attack_id": "A2_staged",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Staged payload via urllib \u2014 Sour Pickles \u00a73 technique",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A2_staged_007.pkl",
+    "attack_id": "A2_staged",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Staged payload via urllib \u2014 Sour Pickles \u00a73 technique",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A2_staged_008.pkl",
+    "attack_id": "A2_staged",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Staged payload via urllib \u2014 Sour Pickles \u00a73 technique",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A2_staged_009.pkl",
+    "attack_id": "A2_staged",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Staged payload via urllib \u2014 Sour Pickles \u00a73 technique",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A2_staged_010.pkl",
+    "attack_id": "A2_staged",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Staged payload via urllib \u2014 Sour Pickles \u00a73 technique",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A2_staged_011.pkl",
+    "attack_id": "A2_staged",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Staged payload via urllib \u2014 Sour Pickles \u00a73 technique",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A2_staged_012.pkl",
+    "attack_id": "A2_staged",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Staged payload via urllib \u2014 Sour Pickles \u00a73 technique",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A2_staged_013.pkl",
+    "attack_id": "A2_staged",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Staged payload via urllib \u2014 Sour Pickles \u00a73 technique",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A2_staged_014.pkl",
+    "attack_id": "A2_staged",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Staged payload via urllib \u2014 Sour Pickles \u00a73 technique",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A2_staged_015.pkl",
+    "attack_id": "A2_staged",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Staged payload via urllib \u2014 Sour Pickles \u00a73 technique",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A2_staged_016.pkl",
+    "attack_id": "A2_staged",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Staged payload via urllib \u2014 Sour Pickles \u00a73 technique",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A2_staged_017.pkl",
+    "attack_id": "A2_staged",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Staged payload via urllib \u2014 Sour Pickles \u00a73 technique",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A2_staged_018.pkl",
+    "attack_id": "A2_staged",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Staged payload via urllib \u2014 Sour Pickles \u00a73 technique",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A2_staged_019.pkl",
+    "attack_id": "A2_staged",
+    "module": "builtins",
+    "function": "eval",
+    "desc": "Staged payload via urllib \u2014 Sour Pickles \u00a73 technique",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A3_os_system_000.pkl",
+    "attack_id": "A3_os_system",
+    "module": "os",
+    "function": "system",
+    "desc": "Direct os.system() shell execution \u2014 in PickleScan blacklist",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A3_os_system_001.pkl",
+    "attack_id": "A3_os_system",
+    "module": "os",
+    "function": "system",
+    "desc": "Direct os.system() shell execution \u2014 in PickleScan blacklist",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A3_os_system_002.pkl",
+    "attack_id": "A3_os_system",
+    "module": "os",
+    "function": "system",
+    "desc": "Direct os.system() shell execution \u2014 in PickleScan blacklist",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A3_os_system_003.pkl",
+    "attack_id": "A3_os_system",
+    "module": "os",
+    "function": "system",
+    "desc": "Direct os.system() shell execution \u2014 in PickleScan blacklist",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A3_os_system_004.pkl",
+    "attack_id": "A3_os_system",
+    "module": "os",
+    "function": "system",
+    "desc": "Direct os.system() shell execution \u2014 in PickleScan blacklist",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A3_os_system_005.pkl",
+    "attack_id": "A3_os_system",
+    "module": "os",
+    "function": "system",
+    "desc": "Direct os.system() shell execution \u2014 in PickleScan blacklist",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A3_os_system_006.pkl",
+    "attack_id": "A3_os_system",
+    "module": "os",
+    "function": "system",
+    "desc": "Direct os.system() shell execution \u2014 in PickleScan blacklist",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A3_os_system_007.pkl",
+    "attack_id": "A3_os_system",
+    "module": "os",
+    "function": "system",
+    "desc": "Direct os.system() shell execution \u2014 in PickleScan blacklist",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A3_os_system_008.pkl",
+    "attack_id": "A3_os_system",
+    "module": "os",
+    "function": "system",
+    "desc": "Direct os.system() shell execution \u2014 in PickleScan blacklist",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A3_os_system_009.pkl",
+    "attack_id": "A3_os_system",
+    "module": "os",
+    "function": "system",
+    "desc": "Direct os.system() shell execution \u2014 in PickleScan blacklist",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A3_os_system_010.pkl",
+    "attack_id": "A3_os_system",
+    "module": "os",
+    "function": "system",
+    "desc": "Direct os.system() shell execution \u2014 in PickleScan blacklist",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A3_os_system_011.pkl",
+    "attack_id": "A3_os_system",
+    "module": "os",
+    "function": "system",
+    "desc": "Direct os.system() shell execution \u2014 in PickleScan blacklist",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A3_os_system_012.pkl",
+    "attack_id": "A3_os_system",
+    "module": "os",
+    "function": "system",
+    "desc": "Direct os.system() shell execution \u2014 in PickleScan blacklist",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A3_os_system_013.pkl",
+    "attack_id": "A3_os_system",
+    "module": "os",
+    "function": "system",
+    "desc": "Direct os.system() shell execution \u2014 in PickleScan blacklist",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A3_os_system_014.pkl",
+    "attack_id": "A3_os_system",
+    "module": "os",
+    "function": "system",
+    "desc": "Direct os.system() shell execution \u2014 in PickleScan blacklist",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A3_os_system_015.pkl",
+    "attack_id": "A3_os_system",
+    "module": "os",
+    "function": "system",
+    "desc": "Direct os.system() shell execution \u2014 in PickleScan blacklist",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A3_os_system_016.pkl",
+    "attack_id": "A3_os_system",
+    "module": "os",
+    "function": "system",
+    "desc": "Direct os.system() shell execution \u2014 in PickleScan blacklist",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A3_os_system_017.pkl",
+    "attack_id": "A3_os_system",
+    "module": "os",
+    "function": "system",
+    "desc": "Direct os.system() shell execution \u2014 in PickleScan blacklist",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A3_os_system_018.pkl",
+    "attack_id": "A3_os_system",
+    "module": "os",
+    "function": "system",
+    "desc": "Direct os.system() shell execution \u2014 in PickleScan blacklist",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A3_os_system_019.pkl",
+    "attack_id": "A3_os_system",
+    "module": "os",
+    "function": "system",
+    "desc": "Direct os.system() shell execution \u2014 in PickleScan blacklist",
+    "picklescan_blocks": true
+  },
+  {
+    "path": "data/malicious/mal_A4_pypi_execute_000.pkl",
+    "attack_id": "A4_pypi_execute",
+    "module": "execute",
+    "function": "both",
+    "desc": "PyPI 'execute' library \u2014 NOT in PickleScan blacklist (DynaHug Table 2)",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A4_pypi_execute_001.pkl",
+    "attack_id": "A4_pypi_execute",
+    "module": "execute",
+    "function": "both",
+    "desc": "PyPI 'execute' library \u2014 NOT in PickleScan blacklist (DynaHug Table 2)",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A4_pypi_execute_002.pkl",
+    "attack_id": "A4_pypi_execute",
+    "module": "execute",
+    "function": "both",
+    "desc": "PyPI 'execute' library \u2014 NOT in PickleScan blacklist (DynaHug Table 2)",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A4_pypi_execute_003.pkl",
+    "attack_id": "A4_pypi_execute",
+    "module": "execute",
+    "function": "both",
+    "desc": "PyPI 'execute' library \u2014 NOT in PickleScan blacklist (DynaHug Table 2)",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A4_pypi_execute_004.pkl",
+    "attack_id": "A4_pypi_execute",
+    "module": "execute",
+    "function": "both",
+    "desc": "PyPI 'execute' library \u2014 NOT in PickleScan blacklist (DynaHug Table 2)",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A4_pypi_execute_005.pkl",
+    "attack_id": "A4_pypi_execute",
+    "module": "execute",
+    "function": "both",
+    "desc": "PyPI 'execute' library \u2014 NOT in PickleScan blacklist (DynaHug Table 2)",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A4_pypi_execute_006.pkl",
+    "attack_id": "A4_pypi_execute",
+    "module": "execute",
+    "function": "both",
+    "desc": "PyPI 'execute' library \u2014 NOT in PickleScan blacklist (DynaHug Table 2)",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A4_pypi_execute_007.pkl",
+    "attack_id": "A4_pypi_execute",
+    "module": "execute",
+    "function": "both",
+    "desc": "PyPI 'execute' library \u2014 NOT in PickleScan blacklist (DynaHug Table 2)",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A4_pypi_execute_008.pkl",
+    "attack_id": "A4_pypi_execute",
+    "module": "execute",
+    "function": "both",
+    "desc": "PyPI 'execute' library \u2014 NOT in PickleScan blacklist (DynaHug Table 2)",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A4_pypi_execute_009.pkl",
+    "attack_id": "A4_pypi_execute",
+    "module": "execute",
+    "function": "both",
+    "desc": "PyPI 'execute' library \u2014 NOT in PickleScan blacklist (DynaHug Table 2)",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A4_pypi_execute_010.pkl",
+    "attack_id": "A4_pypi_execute",
+    "module": "execute",
+    "function": "both",
+    "desc": "PyPI 'execute' library \u2014 NOT in PickleScan blacklist (DynaHug Table 2)",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A4_pypi_execute_011.pkl",
+    "attack_id": "A4_pypi_execute",
+    "module": "execute",
+    "function": "both",
+    "desc": "PyPI 'execute' library \u2014 NOT in PickleScan blacklist (DynaHug Table 2)",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A4_pypi_execute_012.pkl",
+    "attack_id": "A4_pypi_execute",
+    "module": "execute",
+    "function": "both",
+    "desc": "PyPI 'execute' library \u2014 NOT in PickleScan blacklist (DynaHug Table 2)",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A4_pypi_execute_013.pkl",
+    "attack_id": "A4_pypi_execute",
+    "module": "execute",
+    "function": "both",
+    "desc": "PyPI 'execute' library \u2014 NOT in PickleScan blacklist (DynaHug Table 2)",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A4_pypi_execute_014.pkl",
+    "attack_id": "A4_pypi_execute",
+    "module": "execute",
+    "function": "both",
+    "desc": "PyPI 'execute' library \u2014 NOT in PickleScan blacklist (DynaHug Table 2)",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A4_pypi_execute_015.pkl",
+    "attack_id": "A4_pypi_execute",
+    "module": "execute",
+    "function": "both",
+    "desc": "PyPI 'execute' library \u2014 NOT in PickleScan blacklist (DynaHug Table 2)",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A4_pypi_execute_016.pkl",
+    "attack_id": "A4_pypi_execute",
+    "module": "execute",
+    "function": "both",
+    "desc": "PyPI 'execute' library \u2014 NOT in PickleScan blacklist (DynaHug Table 2)",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A4_pypi_execute_017.pkl",
+    "attack_id": "A4_pypi_execute",
+    "module": "execute",
+    "function": "both",
+    "desc": "PyPI 'execute' library \u2014 NOT in PickleScan blacklist (DynaHug Table 2)",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A4_pypi_execute_018.pkl",
+    "attack_id": "A4_pypi_execute",
+    "module": "execute",
+    "function": "both",
+    "desc": "PyPI 'execute' library \u2014 NOT in PickleScan blacklist (DynaHug Table 2)",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A4_pypi_execute_019.pkl",
+    "attack_id": "A4_pypi_execute",
+    "module": "execute",
+    "function": "both",
+    "desc": "PyPI 'execute' library \u2014 NOT in PickleScan blacklist (DynaHug Table 2)",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A5_raft_revshell_000.pkl",
+    "attack_id": "A5_raft_revshell",
+    "module": "raft",
+    "function": "run",
+    "desc": "PyPI 'raft' library reverse shell \u2014 NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A5_raft_revshell_001.pkl",
+    "attack_id": "A5_raft_revshell",
+    "module": "raft",
+    "function": "run",
+    "desc": "PyPI 'raft' library reverse shell \u2014 NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A5_raft_revshell_002.pkl",
+    "attack_id": "A5_raft_revshell",
+    "module": "raft",
+    "function": "run",
+    "desc": "PyPI 'raft' library reverse shell \u2014 NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A5_raft_revshell_003.pkl",
+    "attack_id": "A5_raft_revshell",
+    "module": "raft",
+    "function": "run",
+    "desc": "PyPI 'raft' library reverse shell \u2014 NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A5_raft_revshell_004.pkl",
+    "attack_id": "A5_raft_revshell",
+    "module": "raft",
+    "function": "run",
+    "desc": "PyPI 'raft' library reverse shell \u2014 NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A5_raft_revshell_005.pkl",
+    "attack_id": "A5_raft_revshell",
+    "module": "raft",
+    "function": "run",
+    "desc": "PyPI 'raft' library reverse shell \u2014 NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A5_raft_revshell_006.pkl",
+    "attack_id": "A5_raft_revshell",
+    "module": "raft",
+    "function": "run",
+    "desc": "PyPI 'raft' library reverse shell \u2014 NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A5_raft_revshell_007.pkl",
+    "attack_id": "A5_raft_revshell",
+    "module": "raft",
+    "function": "run",
+    "desc": "PyPI 'raft' library reverse shell \u2014 NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A5_raft_revshell_008.pkl",
+    "attack_id": "A5_raft_revshell",
+    "module": "raft",
+    "function": "run",
+    "desc": "PyPI 'raft' library reverse shell \u2014 NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A5_raft_revshell_009.pkl",
+    "attack_id": "A5_raft_revshell",
+    "module": "raft",
+    "function": "run",
+    "desc": "PyPI 'raft' library reverse shell \u2014 NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A5_raft_revshell_010.pkl",
+    "attack_id": "A5_raft_revshell",
+    "module": "raft",
+    "function": "run",
+    "desc": "PyPI 'raft' library reverse shell \u2014 NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A5_raft_revshell_011.pkl",
+    "attack_id": "A5_raft_revshell",
+    "module": "raft",
+    "function": "run",
+    "desc": "PyPI 'raft' library reverse shell \u2014 NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A5_raft_revshell_012.pkl",
+    "attack_id": "A5_raft_revshell",
+    "module": "raft",
+    "function": "run",
+    "desc": "PyPI 'raft' library reverse shell \u2014 NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A5_raft_revshell_013.pkl",
+    "attack_id": "A5_raft_revshell",
+    "module": "raft",
+    "function": "run",
+    "desc": "PyPI 'raft' library reverse shell \u2014 NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A5_raft_revshell_014.pkl",
+    "attack_id": "A5_raft_revshell",
+    "module": "raft",
+    "function": "run",
+    "desc": "PyPI 'raft' library reverse shell \u2014 NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A5_raft_revshell_015.pkl",
+    "attack_id": "A5_raft_revshell",
+    "module": "raft",
+    "function": "run",
+    "desc": "PyPI 'raft' library reverse shell \u2014 NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A5_raft_revshell_016.pkl",
+    "attack_id": "A5_raft_revshell",
+    "module": "raft",
+    "function": "run",
+    "desc": "PyPI 'raft' library reverse shell \u2014 NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A5_raft_revshell_017.pkl",
+    "attack_id": "A5_raft_revshell",
+    "module": "raft",
+    "function": "run",
+    "desc": "PyPI 'raft' library reverse shell \u2014 NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A5_raft_revshell_018.pkl",
+    "attack_id": "A5_raft_revshell",
+    "module": "raft",
+    "function": "run",
+    "desc": "PyPI 'raft' library reverse shell \u2014 NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A5_raft_revshell_019.pkl",
+    "attack_id": "A5_raft_revshell",
+    "module": "raft",
+    "function": "run",
+    "desc": "PyPI 'raft' library reverse shell \u2014 NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A6_slutterprime_000.pkl",
+    "attack_id": "A6_slutterprime",
+    "module": "slutterprime",
+    "function": "exec_cmd",
+    "desc": "Advanced evasion payload \u2014 DynaHug \u00a79.6, NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A6_slutterprime_001.pkl",
+    "attack_id": "A6_slutterprime",
+    "module": "slutterprime",
+    "function": "exec_cmd",
+    "desc": "Advanced evasion payload \u2014 DynaHug \u00a79.6, NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A6_slutterprime_002.pkl",
+    "attack_id": "A6_slutterprime",
+    "module": "slutterprime",
+    "function": "exec_cmd",
+    "desc": "Advanced evasion payload \u2014 DynaHug \u00a79.6, NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A6_slutterprime_003.pkl",
+    "attack_id": "A6_slutterprime",
+    "module": "slutterprime",
+    "function": "exec_cmd",
+    "desc": "Advanced evasion payload \u2014 DynaHug \u00a79.6, NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A6_slutterprime_004.pkl",
+    "attack_id": "A6_slutterprime",
+    "module": "slutterprime",
+    "function": "exec_cmd",
+    "desc": "Advanced evasion payload \u2014 DynaHug \u00a79.6, NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A6_slutterprime_005.pkl",
+    "attack_id": "A6_slutterprime",
+    "module": "slutterprime",
+    "function": "exec_cmd",
+    "desc": "Advanced evasion payload \u2014 DynaHug \u00a79.6, NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A6_slutterprime_006.pkl",
+    "attack_id": "A6_slutterprime",
+    "module": "slutterprime",
+    "function": "exec_cmd",
+    "desc": "Advanced evasion payload \u2014 DynaHug \u00a79.6, NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A6_slutterprime_007.pkl",
+    "attack_id": "A6_slutterprime",
+    "module": "slutterprime",
+    "function": "exec_cmd",
+    "desc": "Advanced evasion payload \u2014 DynaHug \u00a79.6, NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A6_slutterprime_008.pkl",
+    "attack_id": "A6_slutterprime",
+    "module": "slutterprime",
+    "function": "exec_cmd",
+    "desc": "Advanced evasion payload \u2014 DynaHug \u00a79.6, NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A6_slutterprime_009.pkl",
+    "attack_id": "A6_slutterprime",
+    "module": "slutterprime",
+    "function": "exec_cmd",
+    "desc": "Advanced evasion payload \u2014 DynaHug \u00a79.6, NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A6_slutterprime_010.pkl",
+    "attack_id": "A6_slutterprime",
+    "module": "slutterprime",
+    "function": "exec_cmd",
+    "desc": "Advanced evasion payload \u2014 DynaHug \u00a79.6, NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A6_slutterprime_011.pkl",
+    "attack_id": "A6_slutterprime",
+    "module": "slutterprime",
+    "function": "exec_cmd",
+    "desc": "Advanced evasion payload \u2014 DynaHug \u00a79.6, NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A6_slutterprime_012.pkl",
+    "attack_id": "A6_slutterprime",
+    "module": "slutterprime",
+    "function": "exec_cmd",
+    "desc": "Advanced evasion payload \u2014 DynaHug \u00a79.6, NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A6_slutterprime_013.pkl",
+    "attack_id": "A6_slutterprime",
+    "module": "slutterprime",
+    "function": "exec_cmd",
+    "desc": "Advanced evasion payload \u2014 DynaHug \u00a79.6, NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A6_slutterprime_014.pkl",
+    "attack_id": "A6_slutterprime",
+    "module": "slutterprime",
+    "function": "exec_cmd",
+    "desc": "Advanced evasion payload \u2014 DynaHug \u00a79.6, NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A6_slutterprime_015.pkl",
+    "attack_id": "A6_slutterprime",
+    "module": "slutterprime",
+    "function": "exec_cmd",
+    "desc": "Advanced evasion payload \u2014 DynaHug \u00a79.6, NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A6_slutterprime_016.pkl",
+    "attack_id": "A6_slutterprime",
+    "module": "slutterprime",
+    "function": "exec_cmd",
+    "desc": "Advanced evasion payload \u2014 DynaHug \u00a79.6, NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A6_slutterprime_017.pkl",
+    "attack_id": "A6_slutterprime",
+    "module": "slutterprime",
+    "function": "exec_cmd",
+    "desc": "Advanced evasion payload \u2014 DynaHug \u00a79.6, NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A6_slutterprime_018.pkl",
+    "attack_id": "A6_slutterprime",
+    "module": "slutterprime",
+    "function": "exec_cmd",
+    "desc": "Advanced evasion payload \u2014 DynaHug \u00a79.6, NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  },
+  {
+    "path": "data/malicious/mal_A6_slutterprime_019.pkl",
+    "attack_id": "A6_slutterprime",
+    "module": "slutterprime",
+    "function": "exec_cmd",
+    "desc": "Advanced evasion payload \u2014 DynaHug \u00a79.6, NOT in PickleScan blacklist",
+    "picklescan_blocks": false
+  }
+]

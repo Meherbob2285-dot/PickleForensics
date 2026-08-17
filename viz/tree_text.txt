@@ -1,0 +1,31 @@
+
+══════════════════════════════════════════════════════════════════════
+  TREE: OPCODE FEATURES ONLY
+══════════════════════════════════════════════════════════════════════
+
+  HOW TO READ:
+  |--- feature <= threshold    ← go LEFT if condition is TRUE
+  |--- feature >  threshold    ← go RIGHT if condition is TRUE
+  |--- class: benign           ← leaf: predict BENIGN
+  |--- class: malicious        ← leaf: predict MALICIOUS
+
+|--- FREQ:GLOBAL <= 0.05
+|   |--- weights: [88.00, 0.00] class: 0
+|--- FREQ:GLOBAL >  0.05
+|   |--- weights: [0.00, 88.00] class: 1
+
+
+══════════════════════════════════════════════════════════════════════
+  TREE: OPCODE + SYSCALL FEATURES
+══════════════════════════════════════════════════════════════════════
+
+  HOW TO READ:
+  |--- feature <= threshold    ← go LEFT if condition is TRUE
+  |--- feature >  threshold    ← go RIGHT if condition is TRUE
+  |--- class: benign           ← leaf: predict BENIGN
+  |--- class: malicious        ← leaf: predict MALICIOUS
+
+|--- OP:PERSID <= 0.50
+|   |--- weights: [0.00, 88.00] class: 1
+|--- OP:PERSID >  0.50
+|   |--- weights: [88.00, 0.00] class: 0

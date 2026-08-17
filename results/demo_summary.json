@@ -1,0 +1,99 @@
+{
+  "picklescan": {
+    "TP": 60,
+    "TN": 100,
+    "FP": 0,
+    "FN": 60,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6667
+  },
+  "dynahug_ocsvm": {
+    "TP": 24,
+    "TN": 17,
+    "FP": 3,
+    "FN": 0,
+    "precision": 0.8889,
+    "recall": 1.0,
+    "f1": 0.9412
+  },
+  "pf_opcode_only": {
+    "TP": 24,
+    "TN": 20,
+    "FP": 0,
+    "FN": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "cv_mean": 1.0,
+    "cv_std": 0.0
+  },
+  "pf_combined": {
+    "TP": 24,
+    "TN": 20,
+    "FP": 0,
+    "FN": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "cv_mean": 1.0,
+    "cv_std": 0.0
+  },
+  "repair_rate": 1.0,
+  "constraints_handled": [
+    "presence",
+    "frequency",
+    "namespace",
+    "sequence_bigram"
+  ],
+  "constraints_planned": [
+    "universal_quantifier",
+    "structural_ordering",
+    "relational",
+    "argument_content"
+  ],
+  "predicates_opcode": [
+    {
+      "confidence": 1.0,
+      "support": 1,
+      "n_benign": 0,
+      "conditions": [
+        "op_freq_GLOBAL > 0.05"
+      ],
+      "pure": "True"
+    }
+  ],
+  "predicates_combined": [
+    {
+      "confidence": 1.0,
+      "support": 1,
+      "n_benign": 0,
+      "conditions": [
+        "op_present_PERSID \u2264 0.5"
+      ],
+      "pure": "True"
+    }
+  ],
+  "monitoring_rules": [
+    {
+      "rule_id": "PF-001",
+      "confidence": 1.0,
+      "support": 1,
+      "conditions": [
+        "op_freq_GLOBAL > 0.05"
+      ],
+      "rule_str": "op_freq_GLOBAL > 0.05",
+      "type": "opcode_static"
+    },
+    {
+      "rule_id": "PF-001",
+      "confidence": 1.0,
+      "support": 1,
+      "conditions": [
+        "op_present_PERSID \u2264 0.5"
+      ],
+      "rule_str": "op_present_PERSID \u2264 0.5",
+      "type": "opcode_static"
+    }
+  ]
+}
